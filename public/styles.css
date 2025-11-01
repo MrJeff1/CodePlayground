@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+  }
+  #login, #dashboard, #editor {
+    max-width: 800px;
+    margin: auto;
+  }
+  #projectList li {
+    margin-bottom: 8px;
+  }
+  button {
+    margin: 0 5px 5px 0;
+  }
+  

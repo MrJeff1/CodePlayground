@@ -1,18 +1,18 @@
 {
-  "name": "demo",
-  "version": "0.0.0",
-  "private": "true",
-  "main": "server.js",
+  "name": "Kool-Studio",
+  "version": "0.1.0",
+  "description": "Simple project editor with login, share, HTML/JS editing",
+  "main": "jdoodle.js",
   "scripts": {
-    "test": "mocha --exit tests/*",
-    "start": "node server.js"
-  },
-  "license": "MIT",
-  "devDependencies": {
-    "mocha": "^10.2.0",
-    "supertest": "^6.3.4"
+    "start": "node jdoodle.js"
   },
   "dependencies": {
-    "express": "^4.18.2"
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.0",
+    "bcrypt": "^5.1.0",
+    "sqlite3": "^5.1.4",
+    "uuid": "^9.0.0"
   }
 }
